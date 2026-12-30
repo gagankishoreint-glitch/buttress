@@ -25,6 +25,7 @@ Please follow these rules when updating this file:
 - [BlaZe08-Dev](https://github.com/BlaZe08-Dev)
 - [chintamahathi](https://github.com/chintamahathi)
 - [ff66ccff](https://github.com/ff66ccff)
+- [gagankishoreint-glitch](https://github.com/gagankishoreint-glitch)
 - [gauravkangale](https://github.com/gauravkangale)
 - [grvd5678](https://github.com/grvd5678)
 - [ishannkc](https://github.com/ishannkc)

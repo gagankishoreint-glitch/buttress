@@ -199,7 +199,6 @@
   }
 }
 
-
 /* Split & Bento Grids */
 .bento-grid-2 {
   display: grid;
@@ -259,7 +258,6 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
-
 
 /* Segmented Tabs & Filter Bar */
 .tab-bar {
